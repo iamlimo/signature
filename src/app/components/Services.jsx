@@ -79,6 +79,24 @@ const Services = () => {
             </div>
           </Link>
         </div>
+        <div className=" rounded-xl p-6">
+          {" "}
+          <Link href="https://signaturetv.co/about">
+            <div className="flex justify-center items-center gap-6 p-4">
+              <div className="service-number px-6 py-4">
+                <span>05</span>
+              </div>
+              <div className="service-title px-6 py-4">
+                <span>Streaming & Distribution</span>
+              </div>
+              <div className="service-icon px-6 py-4">
+                <span>
+                  <MoveUpRight />
+                </span>
+              </div>
+            </div>
+          </Link>
+        </div>
       </div>
     </div>
   );

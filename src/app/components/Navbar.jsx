@@ -14,7 +14,11 @@ const Navbar = () => {
     { name: "Home", path: "/" },
     { name: "About", path: "/about-us" },
     { name: "Work", path: "/work" },
-    { name: "Signature TV", path: "https://signaturetv.co/", external: true },
+    {
+      name: "Signature TV",
+      path: "https://signaturetv.co/about",
+      external: true,
+    },
     { name: "Contact", path: "/contact-us" },
   ];
 
@@ -27,8 +31,8 @@ const Navbar = () => {
       path: "/our-services/music-production",
     },
     {
-      name: "Signature TV",
-      path: "https://signaturetv.co/",
+      name: "Streaming & Distribution",
+      path: "https://signaturetv.co/about",
       external: true,
     },
   ];
