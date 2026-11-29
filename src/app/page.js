@@ -30,10 +30,10 @@ const Home = () => {
             <span className="section-kicker">Our story</span>
             <h2>Founder Speech</h2>
             <p>
-              My name is Sanni Dhikrulah Olaniyi, I’m a film producer and a story
-              teller, the founder of Signature Pictures Network. I could remember
-              growing up for me watching different soap operas like the super
-              stories has helped in shaping my vision and passion towards
+              My name is Sanni Dhikrulah Olaniyi, I’m a film producer and a
+              story teller, the founder of Signature Pictures Network. I could
+              remember growing up for me watching different soap operas like the
+              super stories has helped in shaping my vision and passion towards
               storytelling to create my own super stories.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
@@ -71,7 +71,7 @@ const Home = () => {
             <span className="section-kicker">The people</span>
             <h2>Our Team</h2>
           </div>
-          <h3>Our team of creative and talented individuals</h3>
+          {/* <h3 >Our team of creative and talented individuals</h3> */}
           <div className="container mx-auto px-4 py-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 team-grid">
               <div className="team-card">
