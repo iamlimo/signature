@@ -14,6 +14,7 @@ const Navbar = () => {
     { name: "Home", path: "/" },
     { name: "About", path: "/about-us" },
     { name: "Work", path: "/work" },
+    { name: "Spotlight", path: "/blog" },
     {
       name: "Signature TV",
       path: "https://signaturetv.co/about",
