@@ -416,11 +416,6 @@ hr {
   text-align: center;
 }
 
-.project-glitch {
-  min-height: 24px;
-  margin-bottom: 1.5rem;
-}
-
 .home-contact {
   background: linear-gradient(180deg, #171717 0%, #111111 100%);
 }

@@ -7,14 +7,13 @@ import "./Contact-us.css";
 const contactDetails = [
   {
     title: "Office Address",
-    value:
-      "Scandic Court 1, Our Daily Manner Rd, Ikate, Lekki, Lagos, Nigeria",
+    value: "Scandic Court 1, Our Daily Manner Rd, Ikate, Lekki, Lagos, Nigeria",
     href: null,
   },
   {
     title: "Phone",
     value: "+234 902 630 8433",
-    href: "tel:+2349026308433",
+    href: "tel:+2348162059633",
   },
   {
     title: "Email Address",

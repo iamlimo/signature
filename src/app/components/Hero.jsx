@@ -1,11 +1,8 @@
 import React from "react";
 import Image from "next/image";
 import "./Hero.css";
-import { useGlitch } from "react-powerglitch";
 
 const Hero = () => {
-  const glitch = useGlitch();
-
   return (
     <section className="hero-container">
       <div className="hero-poster">
@@ -22,9 +19,7 @@ const Hero = () => {
       <div className="hero-overlay" />
 
       <div className="hero-content">
-        <h3>
-          <span ref={glitch.ref}>SIGNATURE PICTURES NETWORK 🌎</span>
-        </h3>
+        <h3>SIGNATURE PICTURES NETWORK 🌎</h3>
         <h1>
           We Bring Ideas to Life Through
           <br />

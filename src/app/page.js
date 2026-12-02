@@ -5,14 +5,12 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Ticker from "./components/Ticker";
 import Projects from "./components/Projects";
-import { useGlitch } from "react-powerglitch";
 
 import Footer from "./components/Footer";
 import Services from "./components/Services";
 import Partners from "./components/Partners";
 
 const Home = () => {
-  const glitch = useGlitch();
   return (
     <>
       <Navbar />
@@ -28,13 +26,15 @@ const Home = () => {
         <div className="founderSpeechField signature section-shell">
           <div className="founderSpeechContent">
             <span className="section-kicker">Our story</span>
-            <h2>Founder Speech</h2>
+            <h2>Founder & Chief Executive Officer</h2>
             <p>
-              My name is Sanni Dhikrulah Olaniyi, I’m a film producer and a
-              story teller, the founder of Signature Pictures Network. I could
-              remember growing up for me watching different soap operas like the
-              super stories has helped in shaping my vision and passion towards
-              storytelling to create my own super stories.
+              Sanni Dhikrulah Olaniyi, an experienced film producer with 5+
+              years of experience in developing, producing, managing, and
+              delivering film projects. Specializes in feature films, short
+              films, television series, documentaries and music, with expertise
+              in production management, budgeting, creative and technology
+              development, cast and crew coordination, and post-production
+              supervision.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="/founder-speech">
@@ -58,12 +58,7 @@ const Home = () => {
               <a href="https://signaturetv.co">Watch Now</a>
             </button>
           </div>
-          <div className="project-glitch" ref={glitch.ref} aria-hidden="true" />
           <Projects />
-        </div>
-
-        <div className="partners bg-[#1B1B1B] text-white signature section-shell">
-          <Partners />
         </div>
 
         <div className="team signature bg-[#000000] text-white section-shell">
@@ -113,16 +108,20 @@ const Home = () => {
           </div>
         </div>
 
+        <div className="partners bg-[#1B1B1B] text-white signature section-shell">
+          <Partners />
+        </div>
+
         <div className="contact bg-[#1B1B1B] signature section-shell home-contact">
           <span className="section-kicker">Start a conversation</span>
           <h2>Get in touch</h2>
-          <h3 ref={glitch.ref}>Let’s work together</h3>
+          <h3>Let’s work together</h3>
           <p className="text-center">
-            We are always open to discuss your project and improve your online
-            presence.
+            We are always open to creative collaborations, exciting projects and
+            opportunities to bring exceptional African stories to the world
           </p>
           <div className="home-contact__actions">
-            <a href="mailto:info@signaturepictures.co" className="hero-btn">
+            <a href="/contact-us" className="hero-btn">
               Contact Us
             </a>
           </div>

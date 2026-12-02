@@ -3,12 +3,9 @@ import Image from "next/image";
 import Services from "../components/Services";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import { useGlitch } from "react-powerglitch";
 import "./About.css";
 
 const About = () => {
-  const glitch = useGlitch();
-
   return (
     <>
       <Navbar />
@@ -17,13 +14,25 @@ const About = () => {
           <div className="about-content">
             <span className="section-kicker">About us</span>
             <h1>We turn ideas into stories people remember.</h1>
-            <h2 ref={glitch.ref}>Crafting visual stories that leave a signature mark.</h2>
+            <h2>Crafting visual stories that leave a signature mark.</h2>
             <p>
-              At Signature Pictures Network, we’re more than just a video
-              production company — we’re visual storytellers, brand architects,
-              and creative collaborators. Our mission is simple: to help
-              individuals and brands turn their vision into compelling video
-              content that resonates, engages, and inspires.
+              Signature Pictures Network is a forward-thinking African media and
+              entertainment company dedicated to creating, showcasing, and
+              distributing world-class African stories to audiences across the
+              globe. Through its streaming and digital distribution platform,
+              Signature TV, the network brings authentic African films,
+              visualizers, documentaries, commercials, and other compelling
+              audiovisual content to a global audience.
+              <br />
+              At the intersection of creativity, culture, and technology,
+              Signature Pictures Network leverages Signature TV to connect
+              filmmakers, content creators, and audiences through accessible,
+              engaging, and innovative digital entertainment experiences. With a
+              commitment to amplifying African voices, empowering creative
+              talent, and expanding the reach of African storytelling, Signature
+              Pictures Network is shaping the future of how African content is
+              produced, discovered, distributed, experienced, and celebrated
+              worldwide.
             </p>
           </div>
         </section>

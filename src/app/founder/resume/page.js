@@ -68,6 +68,35 @@ const filmography = [
   },
 ];
 
+const technology = [
+  {
+    title: "Signature TV- A streaming and distribution app ",
+    year: "2024",
+    role: "Founder/ CEO",
+    format: "Web and Movile App",
+    cover: "/signature-tv.png",
+  },
+  {
+    title: "ELÉRE - The Spirit Child",
+    year: "2025",
+    role: "Producer / Executive Producer",
+    format: "Short Film",
+    genre: "Drama",
+    runtime: "11mins",
+    language: "Yoruba",
+    company: "Signature Pictures Network",
+    director: "Olaide Abidoye",
+    writer: "Ahmed Oyediran",
+    status: "Completed",
+    cover: "/Éléré_ The Spirit Child.png",
+    synopsis:
+      "Thrust into the spirit realm during prayer, an aging Islamic cleric discovers the Elére, souls bound by ancient covenants who are not all evil, but victims and vessels.",
+    contribution:
+      "Contributed across development, financing, and delivery for ELÉRE - The Spirit Child as Executive Producer, Producer, and Financier, with direct oversight of post-production to ensure the highest narrative and technical quality from start to finish.",
+    distribution: "Released / Licensed",
+  },
+];
+
 const experience = [
   {
     title: "Founder",
@@ -200,9 +229,9 @@ export default function FounderResumePage() {
                       Film Producer
                     </h2>
                     <p className="mt-3 text-sm leading-6 text-[#f3dfe2]">
-                      Developing, producing, managing and delivering film
-                      projects with a focus on authentic African storytelling
-                      and commercially viable content.
+                      Developing, producing, managing and delivering film, and
+                      technology projects with a focus on authentic African
+                      storytelling and commercially viable content.
                     </p>
                   </div>
                 </div>
@@ -392,6 +421,65 @@ export default function FounderResumePage() {
                   <p className="mt-2 text-base leading-7 text-[#2d2d2d]">
                     {film.contribution}
                   </p>
+                </div>
+              </article>
+            ))}
+          </div>
+          <br />
+          <div className="space-y-8">
+            {technology.map((film) => (
+              <article
+                key={film.title}
+                className="rounded-[28px] bg-white p-7 shadow-sm ring-1 ring-[#efe4e0]"
+              >
+                {film.cover && (
+                  <div className="mb-6 overflow-hidden rounded-[20px] border border-[#efe4e0] bg-[#f9f1f1]">
+                    <Image
+                      src={film.cover}
+                      alt={`${film.title} key art`}
+                      width={1200}
+                      height={720}
+                      className="h-[260px] w-full object-cover object-center md:h-[360px]"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+
+                <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+                  <div>
+                    <h3 className="text-2xl font-black text-[#111111]">
+                      {film.title}
+                    </h3>
+                    <p className="mt-1 text-sm uppercase tracking-[0.2em] text-[#c72537]">
+                      {film.year} • {film.format}
+                    </p>
+                  </div>
+                  <span className="rounded-full bg-[#f9e9eb] px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[#7a1d2a]">
+                    {film.status}
+                  </span>
+                </div>
+
+                <div className="mt-6 grid gap-4 text-sm text-[#3b3b3b] md:grid-cols-2 lg:grid-cols-4">
+                  <div>
+                    <span className="font-semibold text-[#111111]">
+                      Production Role:
+                    </span>
+                    <br />
+                    {film.role}
+                  </div>
+                </div>
+
+                <div className="mt-5 grid gap-3 text-sm text-[#3a3a3a] md:grid-cols-2">
+                  <div>
+                    <span className="font-semibold text-[#111111]">
+                      Production Company:
+                    </span>{" "}
+                    Signature TV
+                  </div>
+                  <div>
+                    <span className="font-semibold text-[#111111]">CTO: Isaac Orija</span>{" "}
+                    {film.director}
+                  </div>
                 </div>
               </article>
             ))}

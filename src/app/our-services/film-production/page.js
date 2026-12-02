@@ -30,7 +30,9 @@ const page = () => {
 
   const filmTypes = [
     "Commercials",
-    "Corporate Films",
+    "Feature",
+     "Short", 
+    "TV Shows & Web Series",
     "Documentaries",
     "Music Videos",
     "Event Coverage",
