@@ -54,6 +54,8 @@ const Navbar = () => {
         <div className="site-navbar__desktop">
           <a href="/">Home</a>
           <a href="/about-us">About</a>
+          <a href="/work">Work</a>
+          <a href="/blog">Spotlight</a>
           <a
             href="https://signaturetv.co/"
             target="_blank"

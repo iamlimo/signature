@@ -6,7 +6,7 @@ tags:
 - git
 - pattern
 created: 2026-11-29
-updated: 2026-11-30
+updated: 2026-12-01
 filenames:
 - .refact/buddy/chats/workflows/buddy_docs_gardener.json
 - .refact/buddy/chats/workflows/buddy_setup_coach.json
@@ -15,7 +15,7 @@ kind: pattern
 status: proposed
 superseded_by: null
 deprecated_at: null
-review_after: 2026-11-30
+review_after: 2026-12-01
 source_chat_id: null
 created_at: 2026-11-29T20:41:30.416754159+00:00
 summary: null
